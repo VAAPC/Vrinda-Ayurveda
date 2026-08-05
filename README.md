@@ -1,6 +1,6 @@
 # 🌐 vrundaayurved.in
 
-Short description of what your website does and who it’s for.
+This is the website made for an Ayurvedic Clinic, to provide patients seamless access to basic facilities and to educate general public in the interest of the ancient, traditional wisdom of Ayurveda. This website digitalizes appointments, provides users with the information of Ayurvedic treatments,, provides resources (YouTube links, et.) as well. It displays various products available in the clinic, allowing the public to order them. It also has features for  giving feeddback.
 
 ## 🚀 Live Demo
 [View Website](https://vrundaayurved.in)
